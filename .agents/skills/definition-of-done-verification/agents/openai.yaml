@@ -1,0 +1,3 @@
+interface:
+  display_name: "Definition Of Done Verification"
+  short_description: "Verificer om en coding-opgave faktisk er færdig ud fra acceptance criteria og observerede checks"

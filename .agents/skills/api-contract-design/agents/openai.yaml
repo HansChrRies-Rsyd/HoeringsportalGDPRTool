@@ -1,0 +1,3 @@
+interface:
+  display_name: "API Contract Design"
+  short_description: "Design eller review HTTP/REST/GraphQL og interne API-contracts for semantics, validation, errors, idempotency "

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Documentation And Knowledge Maintenance"
+  short_description: "Opdater varig repository-dokumentation, når code changes ændrer setup, contracts, architecture eller operation"

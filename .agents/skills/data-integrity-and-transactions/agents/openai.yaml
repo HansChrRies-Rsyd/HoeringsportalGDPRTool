@@ -1,0 +1,3 @@
+interface:
+  display_name: "Data Integrity And Transactions"
+  short_description: "Design eller review write paths for transactions, concurrency, idempotency og invariants"

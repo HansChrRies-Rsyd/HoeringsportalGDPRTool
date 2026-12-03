@@ -1,0 +1,3 @@
+interface:
+  display_name: "Static Quality And Conventions"
+  short_description: "Kør og håndhæv repositoryets eksisterende formatter, lint, typecheck, compiler og static-analysis regler"

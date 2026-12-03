@@ -1,0 +1,3 @@
+interface:
+  display_name: "Test Implementation And Verification"
+  short_description: "Skriv og kør robuste automated tests for changed behavior i projektets eksisterende testframework"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Recommendation"
+  short_description: "Recommend an efficient model before coding"
+  default_prompt: "Recommend the lowest-resource model and reasoning level sufficient for this coding task, then wait for my approval before implementation."

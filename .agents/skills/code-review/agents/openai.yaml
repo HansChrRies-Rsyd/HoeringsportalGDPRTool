@@ -1,0 +1,3 @@
+interface:
+  display_name: "Code Review"
+  short_description: "Gennemgå pull requests, merge requests, patches og diffs for correctness, security, maintainability, projektst"

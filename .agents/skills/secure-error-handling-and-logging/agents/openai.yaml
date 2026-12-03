@@ -1,0 +1,3 @@
+interface:
+  display_name: "Secure Error Handling And Logging"
+  short_description: "Implementer eller review sikre error responses og diagnostic logging"

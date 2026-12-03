@@ -1,0 +1,3 @@
+interface:
+  display_name: "Frontend Architecture"
+  short_description: "Design eller review frontend-struktur for component ansvar, state, data fetching, routing, forms og side effec"

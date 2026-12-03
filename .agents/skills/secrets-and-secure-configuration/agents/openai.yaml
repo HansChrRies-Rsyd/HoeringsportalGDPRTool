@@ -1,0 +1,3 @@
+interface:
+  display_name: "Secrets And Secure Configuration"
+  short_description: "Implementer eller review håndtering af secrets og sikker environment-specific configuration"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Data Modeling"
+  short_description: "Design eller review logiske datamodeller, keys, relations og constraints"

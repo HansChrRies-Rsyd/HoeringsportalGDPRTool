@@ -1,0 +1,3 @@
+interface:
+  display_name: "Change Scope Control"
+  short_description: "Afgræns en kodeændring til det nødvendige scope og identificer direkte følgeændringer"

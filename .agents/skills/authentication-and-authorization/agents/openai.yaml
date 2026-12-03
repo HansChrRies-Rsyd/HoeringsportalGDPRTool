@@ -1,0 +1,3 @@
+interface:
+  display_name: "Authentication And Authorization"
+  short_description: "Design, implementer eller review authentication, sessions/tokens og authorization"

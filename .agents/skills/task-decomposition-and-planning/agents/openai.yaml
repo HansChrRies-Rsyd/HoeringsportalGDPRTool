@@ -1,0 +1,3 @@
+interface:
+  display_name: "Task Decomposition And Planning"
+  short_description: "Opdel en coding-opgave i små, afhængighedsbevidste og verificerbare trin"

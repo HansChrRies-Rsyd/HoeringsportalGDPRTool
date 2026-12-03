@@ -1,0 +1,3 @@
+interface:
+  display_name: "Development Orchestrator"
+  short_description: "Klassificer udviklingsopgaver efter domæne og risiko og vælg det mindste relevante sæt specialist-skills"

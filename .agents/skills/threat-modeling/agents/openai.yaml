@@ -1,0 +1,3 @@
+interface:
+  display_name: "Threat Modeling"
+  short_description: "Udfør en letvægts, struktureret threat model for en feature eller systemgrænse"

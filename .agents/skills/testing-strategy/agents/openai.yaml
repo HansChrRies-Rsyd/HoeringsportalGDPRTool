@@ -1,0 +1,3 @@
+interface:
+  display_name: "Testing Strategy"
+  short_description: "Vælg den mindste risikobaserede kombination af automated tests for en coding-ændring"

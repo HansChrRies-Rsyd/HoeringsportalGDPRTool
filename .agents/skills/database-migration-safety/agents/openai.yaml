@@ -1,0 +1,3 @@
+interface:
+  display_name: "Database Migration Safety"
+  short_description: "Design eller review schema migrations for compatibility, locking, large data og recovery"

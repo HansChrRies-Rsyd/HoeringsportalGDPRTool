@@ -1,0 +1,3 @@
+interface:
+  display_name: "Environment And Reproducibility"
+  short_description: "Gør development/build/test environment reproducerbart fra clean checkout"
